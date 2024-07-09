@@ -1,3 +1,15 @@
-# Getting Started
+# Getting Started for Development
+## Running the application
 1. Make sure to have [docker](https://docs.docker.com/desktop/) installed and running properly on your computer.
-2. Install 20.15.1 LTS [nodejs](https://nodejs.org/en)
+2. Go into the project directory
+3. Run `docker compose up -d` (-d runs the container in detached mode, so in the background)
+Congrats you are running the application.
+Go to localhost:3000 to
+## Setting up development environment
+1. Install [nodejs](https://nodejs.org/en) 20.15.1 LTS
+2. Install python 3.11 or later
+3. Go into the project directory
+4. Run `cd ./client && npm install`
+5. Run `cd ../api && pip install pipenv`
+6. Run `pipenv install`
+
