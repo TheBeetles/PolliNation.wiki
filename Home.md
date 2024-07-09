@@ -3,7 +3,7 @@
 1. Make sure to have [docker](https://docs.docker.com/desktop/) installed and running properly on your computer.
 2. Go into the project directory
 3. Run `docker compose up -d` (-d runs the container in detached mode, so in the background)
-Congrats you are running the application.
+Congrats you are running the application.\\
 Go to [localhost:3000](localhost:3000) to
 ## Setting up development environment
 1. Install [nodejs](https://nodejs.org/en) 20.15.1 LTS
