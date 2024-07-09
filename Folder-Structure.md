@@ -7,6 +7,11 @@ Contains individual reusable components
 Contains the CSS files
 ### Rest Of The Folders
 These are route names to the page and inside contains the js for the pages
-## Public Folder
+### Public Folder
 Contains all of the static assets
 # Backend (API Folder)
+Contains the main application, config files, and setup files
+## Pollination Folder
+Contains the database schema/model, routes, and initialization
+### Routes Folder
+Contains all of the routes with each file to separate different functionality of the app
