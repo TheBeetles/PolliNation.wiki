@@ -41,8 +41,17 @@ Method Request: `POST`
 ```
 # Process
 ## Upload Images
-
+Gets and saves the Image the user sent. The user must be logged in.\
+Route: `/api/image/upload`\
+Method Request: `POST`\
+Doesn't require any json.
 ## Get a Image
-
+Gets the image ID and responds with the image.\
+Route: `/api/image/get/<image_id>`\
+Method Request: `GET`
+Doesn't require any json.
 ## Get all images
-
+Sends all the ids of the images taken and saved.\
+Route: `/api/image/get/all`\
+Method Request: `GET`\
+Doesn't require Json.
