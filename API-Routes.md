@@ -48,7 +48,7 @@ Doesn't require any json.
 ## Get a Image
 Gets the image ID and responds with the image.\
 Route: `/api/image/get/<image_id>`\
-Method Request: `GET`
+Method Request: `GET`\
 Doesn't require any json.
 ## Get all images
 Sends all the ids of the images taken and saved.\
