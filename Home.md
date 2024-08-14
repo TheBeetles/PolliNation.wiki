@@ -8,7 +8,7 @@ Congrats you are running the application.\
 Go to `localhost:3000` to view the the front-end\
 `localhost:5000` is the API endpoint\
 `localhost:5433` is the Database URI
-## Setting up development environment
+## Setting up development environment (Not required to run the application)
 1. Install [nodejs](https://nodejs.org/en) 20.15.1 LTS
 2. Install python 3.11 or later
 3. Go into the project directory
