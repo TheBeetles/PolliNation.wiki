@@ -1,4 +1,4 @@
-# Getting Started for Development
+# Getting Started
 ## Running the application
 1. Make sure to have the latest version of [docker](https://docs.docker.com/desktop/) installed and running properly on your computer.
 2. Go into the project directory
@@ -15,4 +15,3 @@ Go to `localhost:3000` to view the the front-end\
 4. Run `cd ./client && npm install`
 5. Run `cd ../api && pip install pipenv`
 6. Run `pipenv install`
-
